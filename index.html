@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>Javasscript Events</title>
+</head>
+<body>
+    <!-- 1. Inline -->
+    <button onclick="toggleTheme()">Toggle Dark Mode</button><button onclick="alert('Button Clicked')">Click Me 1</button>
+    <button onclickl="alert('Button Clicked')">Click Me 1</button>
+    <button id="myButton">Click Me 2</button>
+    <button id="thirdButton">Click Me 3</button>
+    <p id="output">Waiting...</p> 
+    <input type="text" Id="inputBox" Placeholder="Type something...">
+    <p onmouseover="this.style.color='red'"
+    onmouseout="this.style.color='black'"
+    >Hover over this text...
+    </p>
+
+    <!-- Drag & Drop -->
+     <div id="dropzone">Drop Here</div>
+     <img 
+     src="https://images.pexels.com/photos/1031641/pexels-photo-1031641.jpeg"
+     alt="Draggable Image"
+        id="dragItem"
+        draggable="true">
+
+    <!-- DOM Property method -->
+    <!-- Event Listener Method -->
+     <!-- Form Validation -->
+      <form onsubmit="return validateSignUp()">
+        <input type="text" id="Username" placeholder="Enter your username"><br />
+        <input type="email" id="email" placeholder="Enter your email"><br />
+        <input type="password" id="password" placeholder="Enter your password"><br />
+        <button type="submit">Submit</button>
+    </form>
+    <script src="scripts/scripts.js"></script>
+   
+    </body>
+</html>
